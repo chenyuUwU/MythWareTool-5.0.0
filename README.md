@@ -103,10 +103,7 @@
 # MythWare Tool v5.1.1
 
 - 修复了极域 2016 屏幕广播窗口无法最小化的问题
-
-
-## 感谢
-- 本项目解锁功能的实现思路参考了 [https://github.com/imengyu/JiYuTrainer](https://github.com/imengyu/JiYuTrainer)
+- 该功能的排查与实现思路参考了 [https://github.com/imengyu/JiYuTrainer](https://github.com/imengyu/JiYuTrainer)
 
 <br>
 <br>
